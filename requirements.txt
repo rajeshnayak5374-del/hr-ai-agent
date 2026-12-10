@@ -1,0 +1,8 @@
+python-dotenv>=1.0
+pydantic>=2.6
+fastapi>=0.110
+uvicorn[standard]>=0.29
+google-genai
+openai>=1.40
+pinecone>=5.0
+pytest>=8.0
